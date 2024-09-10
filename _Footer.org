@@ -1,0 +1,24 @@
+aplicativo de educação.
+
+A ideia geral é criar um aplicativo que conecte alunos e professores, com um foco em ajudar com o aprendizado. Isso pode incluir a criação de recursos educacionais, como videoaulas, exercícios e quizzes, além de fornecer suporte aos alunos para responder perguntas e dúvidas.
+
+A interface do aplicativo será simples, mas com uma interface intuitiva e amigável. A tecnologia pode ser usada para conectar os alunos com plataformas de ensino online ou outras ferramentas educacionais, além de tornar a experiência mais eficiente e organizada.
+
+É importante ressaltar que essa é apenas uma ideia inicial, e ainda há muito trabalho a se fazer
+
+DESCRIÇÃO FUNCIONAL
+
+| ID  | Descrição | Entrada |Saída|
+| ------------- | ------------- | ------------- | ------------- |
+|FR 01  | criação de quizzes    | questões   | quizz criado  |
+|FR 02  | cadastro de video aula  | link para video  | video do you tube  |
+|FR 03  | separação de aulas     |link para os videos, criação de quizzes|  separar os quizzes e videos por disciplinas |
+|FR 04  | pagina para colocar  duvidas   | nome do aluno e serie  | duvida do aluno  |
+|FR 05  | pagina para resolver duvidas    | nome do professor    | tirar a duvida do aluno |
+
+DESCRIÇÃO NÃO FUNCIONAL
+
+| Tipo| Descrição |
+| ------------- | ------------- |
+| Segurança |  criptografia                 |
+| desempenho  | suporte a 1 mil usuario simultâneos  |
