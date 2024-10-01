@@ -17,13 +17,16 @@ Sim
 ajudar alunos que possui dificuldade de aprender o conteúdo em sala de aula 
 
 7-Quais são os 3 principais concorrentes da empresa?
-chatgpt, luziaia,
+chatgpt, cloe 
+iSign.
+MyHomewor
 
 8-Quais são as 3 referências de sites modelo?
-
+com autor: SILVA, LUCAS. Título da matéria. APP DE EDUCACAO, 2024. Disponível em: <URL>. Acesso em: dia, mês e 2024.
 
 9-Qual o prazo de lançamento do produto?
-ate o final do bimestre
+em breve
 
 10-Vamos fazer um contrato, ok?
+ok
 
