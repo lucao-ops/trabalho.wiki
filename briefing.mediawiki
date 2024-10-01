@@ -1,20 +1,29 @@
 1-Qual o nome da empresa?
+app de aprendizagem
  
 2-Qual segmento da empresa?
+Atender alunos com duvidas e professores que queiram ensinar a materia
  
-3-Qual o segmento da empresa?
+3-Qual o publico-alvo da empresa?
+alunos e professores
 
 4-O projeto se refere a (1) site, (2) sistema ou,(3) aplicativo? Ou todos?
+aplicativo 
 
 5-A empresa  possui Marca ou Manual de identidade Visual?
+Sim
 
 6-Qual o objetivo do projeto?
+ajudar alunos que possui dificuldade de aprender o conteúdo em sala de aula 
 
 7-Quais são os 3 principais concorrentes da empresa?
+chatgpt, luziaia,
 
 8-Quais são as 3 referências de sites modelo?
 
+
 9-Qual o prazo de lançamento do produto?
+ate o final do bimestre
 
 10-Vamos fazer um contrato, ok?
 
